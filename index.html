@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLAM STUDIO PRO</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#171421;color:white;
+ font-family:Tahoma,Arial,sans-serif;
+}
+header{
+ text-align:center;padding:17px;
+ background:linear-gradient(120deg,#9d477e,#492c69);
+}
+header h1{margin:0;font-size:23px;letter-spacing:2px}
+header p{font-size:12px;color:#ffe5f6}
+.app{max-width:950px;margin:auto;padding:12px}
+.layout{display:grid;grid-template-columns:1fr 1.1fr;gap:12px}
+.panel{
+ background:#282236;border:1px solid #493c5b;
+ border-radius:17px;padding:13px;
+}
+h3{margin:5px 0 12px;color:#ffc5e8;font-size:15px}
+.facebox{
+ background:radial-gradient(ellipse,#f3d9d4,#c9a1b6);
+ border-radius:15px;overflow:hidden;
+}
+svg{width:100%;display:block;touch-action:pan-y}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+button{
+ border:0;border-radius:10px;padding:10px 12px;
+ background:#44364f;color:white;font-size:12px;
+ cursor:pointer;
+}
+button:active{transform:scale(.96)}
+button.active{background:#d45a9e;color:white}
+.palette{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+.swatch{
+ height:38px;border-radius:50%;border:3px solid #ffffff33;
+ padding:0;min-width:0;
+}
+.swatch.active{outline:2px solid white;outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.range{width:100%;accent-color:#e66bac}
+.actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.actions button{flex:1}
+.info{font-size:11px;color:#c9b9d1;line-height:2}
+@media(max-width:600px){
+ .layout{grid-template-columns:1fr}
+ .facebox{max-width:420px;margin:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>GLAM STUDIO PRO 💗</h1>
+<p>Professional Makeup & Beauty Studio</p>
+</header>
+
+<div class="app">
+<div class="layout">
+
+<section class="panel">
+<h3>✨ مدل آرایش تو</h3>
+<div class="facebox">
+<svg id="girl" viewBox="0 0 400 510" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+ <radialGradient id="skin">
+  <stop stop-color="#ffe2c9"/>
+  <stop offset="1" stop-color="#d99c83"/>
+ </radialGradient>
+ <linearGradient id="hair">
+  <stop stop-color="#26151b"/>
+  <stop offset=".5" stop-color="#57303a"/>
+  <stop offset="1" stop-color="#21131d"/>
+ </linearGradient>
+ <linearGradient id="shirt">
+  <stop stop-color="#df79b5"/>
+  <stop offset="1" stop-color="#743d88"/>
+ </linearGradient>
+ <filter id="soft">
+  <feGaussianBlur stdDeviation="5"/>
+ </filter>
+</defs>
+
+<!-- بدن -->
+<path d="M75 510 Q82 414 155 393 L245 393 Q318 414 325 510Z" fill="url(#shirt)"/>
+<path d="M155 390 L200 448 L245 390" fill="#f3c5a9"/>
+<path d="M168 380 L232 380 L238 420 Q200 450 162 420Z" fill="url(#skin)"/>
+
+<!-- موهای پشت -->
+<path id="backHair" d="M83 183 Q55 42 196 31 Q349 28 326 207 L345 416 Q315 462 287 391 L275 188 L116 188 L112 394 Q78 460 53 405Z" fill="url(#hair)"/>
+
+<!-- گوش -->
+<ellipse cx="104" cy="248" rx="22" ry="33" fill="#d99e83"/>
+<ellipse cx="296" cy="248" rx="22" ry="33" fill="#d99e83"/>
+
+<!-- صورت -->
+<path d="M104 146 Q111 75 200 75 Q289 75 296 146 L282 289 Q272 370 200 392 Q128 370 118 289Z" fill="url(#skin)"/>
+
+<!-- سایه مو روی پیشانی -->
+<path d="M94 181 Q76 70 170 54 Q265 27 311 137 Q286 115 267 128 Q237 77 207 113 Q163 145 94 181Z" fill="url(#hair)"/>
+<path d="M192 70 Q205 102 192 137 Q215 113 224 91" fill="#71434a"/>
+
+<!-- ابرو -->
+<path d="M130 205 Q154 185 178 203" fill="none" stroke="#57302d" stroke-width="8" stroke-linecap="round"/>
+<path d="M222 203 Q247 185 270 205" fill="none" stroke="#57302d" stroke-width="8" stroke-linecap="round"/>
+
+<!-- سایه چشم -->
+<g id="eyeshadow">
+ <ellipse cx="153" cy="238" rx="36" ry="20" fill="#a76b96" opacity="0"/>
+ <ellipse cx="247" cy="238" rx="36" ry="20" fill="#a76b96" opacity="0"/>
+</g>
+
+<!-- چشم ها -->
+<path d="M119 240 Q153 209 185 240 Q154 265 119 240Z" fill="white"/>
+<path d="M215 240 Q247 209 281 240 Q247 265 215 240Z" fill="white"/>
+<ellipse cx="153" cy="239" rx="13" ry="17" fill="#638e83"/>
+<ellipse cx="247" cy="239" rx="13" ry="17" fill="#638e83"/>
+<ellipse cx="153" cy="239" rx="6" ry="12" fill="#17191c"/>
+<ellipse cx="247" cy="239" rx="6" ry="12" fill="#17191c"/>
+<circle cx="158" cy="233" r="4" fill="white"/>
+<circle cx="252" cy="233" r="4" fill="white"/>
+
+<!-- خط چشم -->
+<g id="liner">
+ <path d="M118 240 Q153 208 186 240" fill="none" stroke="#291a24" stroke-width="2" opacity="0"/>
+ <path d="M214 240 Q247 208 282 240" fill="none" stroke="#291a24" stroke-width="2" opacity="0"/>
+</g>
+
+<!-- بینی -->
+<path d="M198 248 Q187 291 177 300 Q198 312 216 300" fill="none" stroke="#bb806f" stroke-width="3" stroke-linecap="round"/>
+
+<!-- رژگونه -->
+<g id="blush">
+ <ellipse cx="130" cy="302" rx="30" ry="15" fill="#ed789a" opacity="0" filter="url(#soft)"/>
+ <ellipse cx="270" cy="302" rx="30" ry="15" fill="#ed789a" opacity="0" filter="url(#soft)"/>
+</g>
+
+<!-- لب -->
+<path d="M168 331 Q183 316 200 326 Q217 316 232 331 Q216 352 200 351 Q182 352 168 331Z" fill="#ae5d68"/>
+<g id="lips">
+ <path d="M168 331 Q183 316 200 326 Q217 316 232 331 Q216 352 200 351 Q182 352 168 331Z" fill="#d65e83" opacity="0"/>
+</g>
+<path d="M180 333 Q200 338 220 333" fill="none" stroke="#8f4358" stroke-width="2"/>
+
+<!-- موهای کناری -->
+<path d="M96 148 Q70 265 91 382 Q62 425 54 361 Q43 180 83 105Z" fill="url(#hair)"/>
+<path d="M304 148 Q330 265 309 382 Q338 425 346 361 Q357 180 317 105Z" fill="url(#hair)"/>
+
+<!-- گردنبند -->
+<path d="M151 408 Q200 460 249 408" fill="none" stroke="#f4cf8d" stroke-width="3"/>
+<circle cx="200" cy="447" r="6" fill="#f7d68f"/>
+
+</svg>
+</div>
+
+<p class="info">روی محصول موردنظر بزن و سپس روی ناحیه صورت کلیک کن. برای تغییرات، از ابزارها استفاده کن.</p>
+<div class="actions">
+<button onclick="resetMakeup()">↩️ پاک کردن آرایش</button>
+<button onclick="resetAll()">🔄 شروع دوباره</button>
+</div>
+</section>
+
+<section class="panel">
+<h3>💄 انتخاب لوازم آرایش</h3>
+
+<div class="tabs">
+<button class="active" onclick="category('lips',this)">رژلب</button>
+<button onclick="category('eyes',this)">سایه</button>
+<button onclick="category('blush',this)">رژگونه</button>
+<button onclick="category('liner',this)">خط چشم</button>
+</div>
+
+<div id="colors" class="palette"></div>
+
+<div class="tools">
+<button onclick="setTool('apply')">🖌️ قلم آرایش</button>
+<button onclick="setTool('blend')">✨ محو کردن</button>
+<button onclick="setTool('erase')">🧽 پاک‌کن</button>
+</div>
+
+<label class="info">اندازه قلم: <span id="sizeText">50</span></label>
+<input class="range" id="brush" type="range" min="10" max="100" value="50">
+
+<label class="info">شدت رنگ: <span id="opacityText">60%</span></label>
+<input class="range" id="opacity" type="range" min="10" max="100" value="60">
+
+<hr style="border-color:#51445c;margin:18px 0">
+
+<h3>💇 تغییر مدل مو</h3>
+<div class="tools">
+<button onclick="hairColor('#21131d')">مشکی</button>
+<button onclick="hairColor('#663b27')">قهوه‌ای</button>
+<button onclick="hairColor('#a66a36')">کاراملی</button>
+<button onclick="hairColor('#b94b67')">صورتی</button>
+<button onclick="hairColor('#d6b36c')">بلوند</button>
+</div>
+
+<h3>👗 انتخاب لباس</h3>
+<div class="tools">
+<button onclick="clothes('#df79b5')">صورتی</button>
+<button onclick="clothes('#594d9e')">بنفش</button>
+<button onclick="clothes('#263d69')">آبی</button>
+<button onclick="clothes('#292929')">مشکی</button>
+<button onclick="clothes('#9e3939')">قرمز</button>
+</div>
+
+<p class="info">GLAM STUDIO PRO | Beauty is an art ✨</p>
+</section>
+
+</div>
+</div>
+
+<script>
+const colors={
+ lips:['#a00035','#d52358','#ed547c','#ff779c','#8d2047','#a94832','#e77d55','#a52b2b','#d90070','#7c174b','#b56b75','#f4a1ad','#772c55','#c73c44','#ff315f','#b84b26','#902b39','#e85eaa','#f3a5bd','#6b1644'],
+ eyes:['#b17b62','#8b5a9d','#d5a5c7','#704d9e','#de80a7','#aa9b65','#596eaa','#4d3d50','#edb46c','#bd4a70','#8a867c','#c78c7b','#30233e','#f2d5a5','#ae85bd'],
+ blush:['#e98a9c','#ed6c88','#d95a77','#f2a4a8','#d87995','#bd6579','#f6b6a5','#c85a5a','#db8eac','#ed9c78'],
+ liner:['#17121b','#38212c','#63424e','#402c20','#332f48','#785b5b']
+};
+let current='lips',selected=colors.lips[0],tool='apply';
+
+function category(c,btn){
+ current=c;
+ document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'));
+ btn.classList.add('active');
+ selected=colors[c][0];
+ drawColors();
+}
+function drawColors(){
+ let box=document.getElementById('colors');
+ box.innerHTML='';
+ colors[current].forEach((c,i)=>{
+ let b=document.createElement('button');
+ b.className='swatch'+(i===0?' active':'');
+ b.style.background=c;
+ b.title=c;
+ b.onclick=()=>{
+ selected=c;
+ document.querySelectorAll('.swatch').forEach(x=>x.classList.remove('active'));
+ b.classList.add('active');
+ };
+ box.appendChild(b);
+ });
+}
+function setTool(t){
+ tool=t;
+ document.querySelectorAll('.tools button').forEach(b=>b.classList.remove('active'));
+ event?.currentTarget?.classList.add('active');
+}
+const svg=document.getElementById('girl');
+const NS='http://www.w3.org/2000/svg';
+
+function applyRegion(x,y){
+ let id,el;
+ if(current==='lips' && y>310 && y<365){
+  id='lips';el=svg.querySelector('#lips path');
+ }else if(current==='eyes' && y>195 && y<263){
+  id='eyeshadow';
+  let index=x<200?0:1;
+  el=svg.querySelectorAll('#eyeshadow ellipse')[index];
+ }else if(current==='blush' && y>275 && y<330){
+  id='blush';
+  let index=x<200?0:1;
+  el=svg.querySelectorAll('#blush ellipse')[index];
+ }else if(current==='liner' && y>205 && y<255){
+  id='liner';
+  let index=x<200?0:1;
+  el=svg.querySelectorAll('#liner path')[index];
+ }else return;
+
+ if(tool==='erase'){
+  el.setAttribute('opacity',0);
+ }else if(tool==='blend'){
+  el.setAttribute('opacity',Math.max(.05,parseFloat(el.getAttribute('opacity')||0)-.12));
+ }else{
+  el.setAttribute('fill',selected);
+  el.setAttribute('opacity',document.getElementById('opacity').value/100);
+  if(current==='liner')el.setAttribute('stroke',selected);
+  if(current==='eyes')el.setAttribute('rx',Math.max(20,document.getElementById('brush').value*.55));
+ }
+}
+
+svg.addEventListener('pointerdown',e=>{
+ const pt=svg.createSVGPoint();
+ pt.x=e.clientX;pt.y=e.clientY;
+ const p=pt.matrixTransform(svg.getScreenCTM().inverse());
+ applyRegion(p.x,p.y);
+});
+
+function hairColor(c){
+ svg.querySelector('#backHair').setAttribute('fill',c);
+ svg.querySelectorAll('svg > path').forEach(p=>{
+ if(p.getAttribute('fill')==='url(#hair)')p.setAttribute('fill',c);
+ });
+}
+function clothes(c){
+ svg.querySelector('path[fill="url(#shirt)"]').setAttribute('fill',c);
+}
+function resetMakeup(){
+ ['#lips path','#eyeshadow ellipse','#blush ellipse','#liner path'].forEach(s=>{
+ svg.querySelectorAll(s).forEach(e=>e.setAttribute('opacity',0));
+ });
+}
+function resetAll(){
+ resetMakeup();
+ hairColor('#26151b');
+ clothes('#df79b5');
+}
+document.getElementById('brush').oninput=e=>{
+ document.getElementById('sizeText').textContent=e.target.value;
+};
+document.getElementById('opacity').oninput=e=>{
+ document.getElementById('opacityText').textContent=e.target.value+'%';
+};
+drawColors();
+</script>
+</body>
+</html>
